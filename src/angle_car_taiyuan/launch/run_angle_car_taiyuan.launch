@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<launch>      
+    <node pkg ="angle_car_taiyuan" name="angle_car_taiyuan" type="angle_car_taiyuan" clear_params="true" output="screen" respawn="true">
+      <rosparam file="$(find angle_car_taiyuan)/cfg/params.yaml" command="load"/>
+    </node>
+  <!-- <node pkg="rviz" type="rviz" name="rviz" args="-d $(find angle_car_taiyuan)/launch/demo.rviz"/> -->
+</launch>

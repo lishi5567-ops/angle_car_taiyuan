@@ -1,0 +1,27 @@
+angleCarTaiyuan:
+
+  angle_offset: -0.0
+  downsample_size: 0.08
+  line_offset_limit: 0.04
+  auto_cali_offset: -1.1
+  auto_cali_flag: 1  # 0-false 1-true
+  receive_chassis: 0  # 0-false 1-true
+
+  cluster:
+    setCorePointMinPts: 15
+    setClusterTolerance: 0.2
+    setMinClusterSize: 500
+    setMaxClusterSize: 10000
+    height_limit: 1.2
+
+  extract_plane:
+    setDistanceThreshold: 0.06
+
+  compute_normals:
+    setRadiusSearch: 0.5
+    normal_viewpoint: [639098.77, 4173818.42, 0.0] # view_point,the normals pointing
+
+  distance_params:
+    manual_limit: 3.0
+    dowel_trans: -1.63
+    selected_cloud_length_limit: 4.0
